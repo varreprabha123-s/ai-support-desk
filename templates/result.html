@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SheCodes AI Analysis Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🤖 AI Support Analysis</h1>
+
+    <div class="result-card">
+
+        <h3>Ticket Details</h3>
+
+        <p><b>Ticket ID:</b> {{ ticket_id }}</p>
+
+        <p><b>Issue Type:</b> {{ issue_type }}</p>
+
+        <p><b>Priority:</b> {{ priority }}</p>
+
+        <p><b>Status:</b> Open</p>
+
+        <p><b>Escalation:</b> {{ escalation }}</p>
+
+        <hr>
+
+        <h3>Suggested Reply</h3>
+
+        <p>{{ reply }}</p>
+
+    </div>
+
+    <br>
+
+    <a href="/">
+        <button>Analyze Another Ticket</button>
+    </a>
+
+    <hr>
+    <p style="text-align:center; color:#666;">
+        🚀 Developed by <b>Team SheCodes</b>
+    </p>
+
+</div>
+
+</body>
+</html>

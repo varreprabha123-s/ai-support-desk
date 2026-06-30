@@ -1,0 +1,14 @@
+[
+  {
+    "question": "How long does support take?",
+    "answer": "Most requests are reviewed within one business day."
+  },
+  {
+    "question": "What should I include in my message?",
+    "answer": "Include the issue summary, affected account, and any steps you already tried."
+  },
+  {
+    "question": "Can I report a security issue?",
+    "answer": "Yes. Security reports are prioritized and escalated immediately."
+  }
+]

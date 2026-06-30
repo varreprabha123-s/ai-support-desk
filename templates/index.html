@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SheCodes AI Customer Support Desk</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤖 SheCodes AI Customer Support Desk</h1>
+
+    <p>Describe your issue below and our AI assistant will analyze it.</p>
+
+    <form action="/submit" method="POST">
+
+        <textarea
+            name="message"
+            rows="8"
+            placeholder="Example: I can't login to my account..."
+            required></textarea>
+
+        <br><br>
+
+        <button type="submit">Analyze Ticket</button>
+
+    </form>
+
+    <hr>
+    <p style="text-align:center; color:#666;">
+        🚀 Developed by <b>Team SheCodes</b>
+    </p>
+
+</div>
+
+</body>
+</html>
